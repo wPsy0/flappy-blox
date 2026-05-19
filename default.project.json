@@ -1,0 +1,67 @@
+{
+  "name": "Flappy Blox",
+  "tree": {
+    "$className": "DataModel",
+
+    "ServerStorage": {
+      "ServerPackages": {
+        "$path": "ServerPackages"
+      }
+    },
+
+    "ReplicatedStorage": {
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Shared": {
+        "$path": "src/shared"
+      },
+
+      "BirdPosition": { "$className": "NumberValue" },
+      "BirdVelocity": { "$className": "NumberValue" },
+      "GameState":    { "$className": "StringValue" },
+      "MaxScore":     { "$className": "NumberValue" },
+      "Score":        { "$className": "NumberValue" },
+      "PipesData":    { "$className": "Configuration" }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+
+    "Workspace": {
+      "$properties": {
+        "FilteringEnabled": true,
+        "StreamingEnabled": false
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Ambient": [
+          1,
+          1,
+          1
+        ],
+        "Brightness": 2,
+        "GlobalShadows": true,
+        "Outlines": true,
+        "Technology": "Voxel"
+      }
+    },
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}
